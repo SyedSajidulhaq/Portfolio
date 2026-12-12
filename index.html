@@ -1,194 +1,503 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Syed Sajid Ul Haq Portfolio</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Portfolio of Syed Sajid Ul Haq — creative technology, software development, graphic design and digital projects.">
+  <meta property="og:title" content="Syed Sajid Ul Haq — Creative Technologist">
+  <meta property="og:description" content="Explore the work, projects and creative technology journey of Syed Sajid Ul Haq.">
+  <meta property="og:type" content="website">
+  <title>Syed Sajid Ul Haq — Creative Technologist</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
+  <div class="noise" aria-hidden="true"></div>
 
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Syed Sajid Ul Haq — Home">
+      <span class="brand-mark">S</span>
+      <span>SYED SAJID <b>UL HAQ</b></span>
+    </a>
 
-<!-- Sidebar -->
-<button class="sidebar-toggle" id="sidebarToggle"><i class="fas fa-bars"></i></button>
-<div class="sidebar" id="sidebar">
-  <nav>
-    <a href="#hero"><i class="fas fa-home"></i> Home</a>
-    <a href="#about"><i class="fas fa-user"></i> About</a>
-    <a href="#templates"><i class="fas fa-briefcase"></i> Projects</a>
-    <a href="#projects"><i class="fas fa-project-diagram"></i> Services Offered</a>
-    <a href="#skills"><i class="fas fa-lightbulb"></i> Skills</a>
-    <a href="#timeline"><i class="fas fa-history"></i> Timeline</a>
-    <a href="#achievements"><i class="fas fa-trophy"></i> Achievements</a>
-    <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
-  </nav>
-</div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
 
-<!-- Content -->
-<div class="content">
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Creative work</a>
+      <a href="#ventures">CRESCENTON</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact" class="nav-cta">Let's talk <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </nav>
+  </header>
 
-<!-- Hero -->
-<header id="hero">
-  <h1 id="hero-name"></h1>
-  <p id="hero-subtitle">Web Developer • Designer • AI Innovator</p>
-  <a href="assets/Syed_Sajid_Ul_Haq_Resume.pdf" download class="resume-btn">Download Resume</a>
-</header>
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> AVAILABLE FOR CREATIVE PROJECTS</div>
+        <h1 class="name-reveal"><span>Syed Sajid</span><br><em>Ul Haq.</em></h1>
 
-<!-- About -->
-<section id="about">
-  <h2 class="gradient-text">About Me</h2>
-  <p>Hello! I'm <strong>Syed Sajid Ul Haq</strong>, a passionate web developer, AI enthusiast, and founder of <a href="https://crescenton.netlify.app" target="_blank">Crescenton</a>. I create modern, responsive websites, AI tools, and design solutions that stand out. Reach me at <a href="mailto:syedsajidulhaq@gmail.com">syedsajidulhaq@gmail.com</a>.</p>
-</section>
+        <div class="role-rotator" aria-label="Professional roles">
+          <span>CTO, CRESCENTON</span>
+          <span>Web Developer</span>
+          <span>Python Developer</span>
+          <span>Independent Graphic Designer</span>
+          <span>AI ENTHUSIAST</span>
+          <span>AI RESEARCHER</span>
+          <span>SEO EXPERT</span>
+          <span>ANIMATOR</span>
+          <span>Vibe Coder</span>
+        </div>
 
-<!-- Tech Stack -->
-<section id="skills">
-  <h2 class="gradient-text">Tech Stack</h2>
-  <div class="tech-stack">
-    <div class="tech"><span>HTML</span><div class="bar"><div class="progress" style="width: 95%;">95%</div></div></div>
-    <div class="tech"><span>CSS</span><div class="bar"><div class="progress" style="width: 80%;">80%</div></div></div>
-    <div class="tech"><span>Python</span><div class="bar"><div class="progress" style="width: 60%;">60%</div></div></div>
-    <div class="tech"><span>Prompt Engineering</span><div class="bar"><div class="progress" style="width: 95%;">95%</div></div></div>
-    <div class="tech"><span>AI Tools</span><div class="bar"><div class="progress" style="width: 90%;">90%</div></div></div>
-  </div>
-</section>
- 
-<!-- Portfolio / Website Templates -->
-<section id="templates">
-  <h2 class="gradient-text">Website Templates</h2>
-  <p class="section-desc">
-    Explore some of my ready-made website templates. Click "Open in New Tab" to see the full version.
-  </p>
+        <p class="intro">
+          A technology enthusiast and creative professional exploring the intersection of software development, artificial intelligence, graphic design and digital innovation.
+        </p>
 
-  <div class="template-grid">
-    <!-- Template 1 -->
-    <div class="slider-container">
-      <h3>Funngrow Teen Page</h3>
-      <div class="slider">
-        <img src="template/tempelate0_slide1.jpg" alt="Funngrow Teen Screenshot 1">
-        <img src="template/tempelate0_slide2.jpg" alt="Funngrow Teen Screenshot 2">
-        <img src="template/tempelate0_slide3.jpg" alt="Funngrow Teen Screenshot 3">
-        <img src="template/tempelate0_slide4.jpg" alt="Funngrow Teen Screenshot 4">
-        <img src="template/tempelate0_slide5.jpg" alt="Funngrow Teen Screenshot 5">
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">Explore my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          <a class="btn secondary" href="assets/Syed_Sajid_Ul_Haq_Resume.pdf" target="_blank" rel="noopener noreferrer">View résumé <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="hero-meta">
+          <span>Based in Kashmir, India</span>
+        </div>
       </div>
-       <br>
-      <a href="https://syedsajidulhaq.github.io/Funngrow-Teen-Page/teens.html" target="_blank" class="btn">Open in New Tab</a>
-    </div>
 
-    <!-- Template 2 -->
-    <div class="slider-container">
-      <h3>EduLearn (Educational Website)</h3>
-      <div class="slider">
-        <img src="template/template1_slide1.jpg" alt="Template 2 Screenshot 1">
-        <img src="template/template1_slide2.jpg" alt="Template 2 Screenshot 2">
-        <img src="template/template1_slide3.jpg" alt="Template 2 Screenshot 3">
-        <img src="template/template1_slide4.jpg" alt="Template 2 Screenshot 4">
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-monogram">S<span>.</span></div>
+        <div class="floating-tag tag-one"><i class="fa-solid fa-code"></i> Development</div>
+        <div class="floating-tag tag-two"><i class="fa-solid fa-pen-nib"></i> Visual design</div>
+        <div class="floating-tag tag-three"><i class="fa-solid fa-wand-magic-sparkles"></i> Creative tech</div>
       </div>
-       <br>
-      <a href="https://cresenton.netlify.app/template/template1" target="_blank" class="btn">Open in New Tab</a>
-    </div>
 
-    <!-- Template 3 -->
-    <div class="slider-container">
-      <h3>ShopEase (E-Commerce Website)</h3>
-      <div class="slider">
-        <img src="template/template2_slide1.jpg" alt="Template 3 Screenshot 1">
-        <img src="template/template2_slide2.jpg" alt="Template 3 Screenshot 2">
-        <img src="template/template2_slide3.jpg" alt="Template 3 Screenshot 3">
-        <img src="template/template2_slide4.jpg" alt="Template 3 Screenshot 4">
-        <img src="template/template2_slide5.jpg" alt="Template 3 Screenshot 5">
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-kicker">01 / THE PERSON</div>
+      <div class="section-heading">
+        <h2>Curious by nature.<br><em>Creative by practice.</em></h2>
+        <p>I enjoy combining technology, design and storytelling to turn ideas into practical products and polished visuals.</p>
       </div>
-      <br>
-      <a href="https://cresenton.netlify.app/template/template2" target="_blank" class="btn">Open in New Tab</a>
-    </div>
-    <script>
-document.querySelectorAll('.slider').forEach(slider => {
-  const slides = slider.querySelectorAll('img');
-  let current = 0;
 
-  slides[current].classList.add('active'); // show first slide
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="card-index">A — PROFILE</span>
+          <p>
+            Alongside my technology work, I work as an independent graphic designer, creating logos, brand graphics, YouTube thumbnails, posters, Open Graph visuals and promotional creatives for creators, institutes and brands. My wider work also includes responsive websites, video editing and AI-assisted creative workflows. As CTO of CRESCENTON, I contribute to product direction, development and creative technology across a growing ecosystem.
+          </p>
+          <p>I value learning by building: understanding the problem, shaping the idea, and refining the final experience.</p>
+        </div>
 
-  setInterval(() => {
-    slides[current].classList.remove('active');
-    current = (current + 1) % slides.length;
-    slides[current].classList.add('active');
-  }, 2000); // 3 seconds per slide
-});
-</script>
+        <div class="fact-card">
+          <div><b>01</b><span>Web &amp; app experiences</span></div>
+          <div><b>02</b><span>Graphic &amp; visual design</span></div>
+          <div><b>03</b><span>Motion &amp; video editing</span></div>
+          <div><b>04</b><span>Programming &amp; experimentation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVE WORK -->
+    <section class="section work" id="work">
+      <div class="section-kicker">02 / CREATIVE PORTFOLIO</div>
+      <div class="work-title">
+        <div>
+          <h2>Visual work,<br><em>made to communicate.</em></h2>
+          <p>Independent graphic design across brand identities, thumbnails, posters, Open Graph visuals and promotional campaigns.</p>
+        </div>
+        <span class="work-count">SELECTED CREATIVE WORK</span>
+      </div>
+
+      <div class="creative-subhead">
+        <div>
+          <span class="project-type">01 — BRAND IDENTITIES</span>
+          <h3>Logos &amp; icons</h3>
+          <p>Logo and icon explorations. Select a design to view it in full size.</p>
+        </div>
+      </div>
+
+      <div class="marquee-shell logo-marquee" aria-label="Logo and icon designs">
+        <div class="marquee-track logo-track">
+          <a class="marquee-item lightbox-trigger" href="assets/logos/logo1.png" data-caption="Crescenton Brand Logo">
+  <img loading="lazy" src="assets/logos/logo1.png" alt="Crescenton Brand Logo">
+  <span>Crescenton</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo2.png" data-caption="Inventive Buzz Channel Identity">
+  <img loading="lazy" src="assets/logos/logo2.png" alt="Inventive Buzz Channel Identity">
+  <span>Inventive Buzz</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo3.png" data-caption="CresQR Icon">
+  <img loading="lazy" src="assets/logos/logo3.png" alt="CresQR Icon">
+  <span>CresQR</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo4.png" data-caption="CresFocus Icon">
+  <img loading="lazy" src="assets/logos/logo4.png" alt="CresFocus Icon">
+  <span>CresFocus</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo5.jpg" data-caption="KIE Institutional Logo">
+  <img loading="lazy" src="assets/logos/logo5.jpg" alt="KIE Institutional Logo">
+  <span>KIE</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo7.png" data-caption="Crescenton Ads Icon">
+  <img loading="lazy" src="assets/logos/logo7.png" alt="Crescenton Ads Icon">
+  <span>Crescenton Ads</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo8.png" data-caption="IQRA DGI Institutional Logo">
+  <img loading="lazy" src="assets/logos/logo8.png" alt="IQRA DGI Institutional Logo">
+  <span>IQRA DGI</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo9.png" data-caption="Mujaddia Institutional Logo">
+  <img loading="lazy" src="assets/logos/logo9.png" alt="Mujaddia Institutional Logo">
+  <span>Mujaddia</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo10.png" data-caption="Mufti Syed Nayeem Ul Haq Channel Identity">
+  <img loading="lazy" src="assets/logos/logo10.png" alt="Mufti Syed Nayeem Ul Haq Channel Identity">
+  <span>Channel Identity</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo11.jpg" data-caption="SQM Channel Identity">
+  <img loading="lazy" src="assets/logos/logo11.jpg" alt="SQM Channel Identity">
+  <span>SQM</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo12.jpg" data-caption="Syed Connect Icon">
+  <img loading="lazy" src="assets/logos/logo12.jpg" alt="Syed Connect Icon">
+  <span>Syed Connect</span>
+</a>
+
+<a class="marquee-item lightbox-trigger" href="assets/logos/logo6.jpg" data-caption="Kaazmi Writer Channel Identity">
+  <img loading="lazy" src="assets/logos/logo6.jpg" alt="Kaazmi Writer Channel Identity">
+  <span>Kaazmi Writer</span>
+</a>  </div>
+      </div>
+
+      <div class="creative-subhead">
+        <div>
+          <span class="project-type">02 — INDEPENDENT GRAPHIC DESIGN</span>
+          <h3>Posters, thumbnails &amp; campaigns</h3>
+          <p>Selected work for creators, educational institutions, organisations and brands, including banners, thumbnails, posters and social visuals.</p>
+        </div>
+      </div>
+
+      <div class="marquee-shell creative-marquee" aria-label="Graphic design portfolio">
+        <div class="marquee-track creative-track">
+      <a class="marquee-item lightbox-trigger" href="assets/gallery/work-01.jpg" data-caption="Thumbnail / Open Graph / Poster Design 01"><img loading="lazy" src="assets/gallery/work-01.jpg" alt="Thumbnail, Open Graph and promotional poster design 01"><span>Creative Work 01</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-02.jpg" data-caption="Thumbnail / Open Graph / Poster Design 02"><img loading="lazy" src="assets/gallery/work-02.jpg" alt="Thumbnail, Open Graph and promotional poster design 02"><span>Creative Work 02</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-03.jpg" data-caption="Thumbnail / Open Graph / Poster Design 03"><img loading="lazy" src="assets/gallery/work-03.jpg" alt="Thumbnail, Open Graph and promotional poster design 03"><span>Creative Work 03</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-04.jpg" data-caption="Thumbnail / Open Graph / Poster Design 04"><img loading="lazy" src="assets/gallery/work-04.jpg" alt="Thumbnail, Open Graph and promotional poster design 04"><span>Creative Work 04</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-05.jpg" data-caption="Thumbnail / Open Graph / Poster Design 05"><img loading="lazy" src="assets/gallery/work-05.jpg" alt="Thumbnail, Open Graph and promotional poster design 05"><span>Creative Work 05</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-06.jpg" data-caption="Thumbnail / Open Graph / Poster Design 06"><img loading="lazy" src="assets/gallery/work-06.jpg" alt="Thumbnail, Open Graph and promotional poster design 06"><span>Creative Work 06</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-07.jpg" data-caption="Thumbnail / Open Graph / Poster Design 07"><img loading="lazy" src="assets/gallery/work-07.jpg" alt="Thumbnail, Open Graph and promotional poster design 07"><span>Creative Work 07</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-08.jpg" data-caption="Thumbnail / Open Graph / Poster Design 08"><img loading="lazy" src="assets/gallery/work-08.jpg" alt="Thumbnail, Open Graph and promotional poster design 08"><span>Creative Work 08</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-09.jpg" data-caption="Thumbnail / Open Graph / Poster Design 09"><img loading="lazy" src="assets/gallery/work-09.jpg" alt="Thumbnail, Open Graph and promotional poster design 09"><span>Creative Work 09</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-10.jpg" data-caption="Thumbnail / Open Graph / Poster Design 10"><img loading="lazy" src="assets/gallery/work-10.jpg" alt="Thumbnail, Open Graph and promotional poster design 10"><span>Creative Work 10</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-11.jpg" data-caption="Thumbnail / Open Graph / Poster Design 11"><img loading="lazy" src="assets/gallery/work-11.jpg" alt="Thumbnail, Open Graph and promotional poster design 11"><span>Creative Work 11</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-12.jpg" data-caption="Thumbnail / Open Graph / Poster Design 12"><img loading="lazy" src="assets/gallery/work-12.jpg" alt="Thumbnail, Open Graph and promotional poster design 12"><span>Creative Work 12</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-13.jpg" data-caption="Thumbnail / Open Graph / Poster Design 13"><img loading="lazy" src="assets/gallery/work-13.jpg" alt="Thumbnail, Open Graph and promotional poster design 13"><span>Creative Work 13</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-14.jpg" data-caption="Thumbnail / Open Graph / Poster Design 14"><img loading="lazy" src="assets/gallery/work-14.jpg" alt="Thumbnail, Open Graph and promotional poster design 14"><span>Creative Work 14</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-15.jpg" data-caption="Thumbnail / Open Graph / Poster Design 15"><img loading="lazy" src="assets/gallery/work-15.jpg" alt="Thumbnail, Open Graph and promotional poster design 15"><span>Creative Work 15</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-16.jpg" data-caption="Thumbnail / Open Graph / Poster Design 16"><img loading="lazy" src="assets/gallery/work-16.jpg" alt="Thumbnail, Open Graph and promotional poster design 16"><span>Creative Work 16</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-17.jpg" data-caption="Thumbnail / Open Graph / Poster Design 17"><img loading="lazy" src="assets/gallery/work-17.jpg" alt="Thumbnail, Open Graph and promotional poster design 17"><span>Creative Work 17</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-18.jpg" data-caption="Thumbnail / Open Graph / Poster Design 18"><img loading="lazy" src="assets/gallery/work-18.jpg" alt="Thumbnail, Open Graph and promotional poster design 18"><span>Creative Work 18</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-19.jpg" data-caption="Thumbnail / Open Graph / Poster Design 19"><img loading="lazy" src="assets/gallery/work-19.jpg" alt="Thumbnail, Open Graph and promotional poster design 19"><span>Creative Work 19</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-20.jpg" data-caption="Thumbnail / Open Graph / Poster Design 20"><img loading="lazy" src="assets/gallery/work-20.jpg" alt="Thumbnail, Open Graph and promotional poster design 20"><span>Creative Work 20</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-21.jpg" data-caption="Thumbnail / Open Graph / Poster Design 21"><img loading="lazy" src="assets/gallery/work-21.jpg" alt="Thumbnail, Open Graph and promotional poster design 21"><span>Creative Work 21</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-22.jpg" data-caption="Thumbnail / Open Graph / Poster Design 22"><img loading="lazy" src="assets/gallery/work-22.jpg" alt="Thumbnail, Open Graph and promotional poster design 22"><span>Creative Work 22</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-23.jpg" data-caption="Thumbnail / Open Graph / Poster Design 23"><img loading="lazy" src="assets/gallery/work-23.jpg" alt="Thumbnail, Open Graph and promotional poster design 23"><span>Creative Work 23</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-24.jpg" data-caption="Thumbnail / Open Graph / Poster Design 24"><img loading="lazy" src="assets/gallery/work-24.jpg" alt="Thumbnail, Open Graph and promotional poster design 24"><span>Creative Work 24</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-25.jpg" data-caption="Thumbnail / Open Graph / Poster Design 25"><img loading="lazy" src="assets/gallery/work-25.jpg" alt="Thumbnail, Open Graph and promotional poster design 25"><span>Creative Work 25</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-26.jpg" data-caption="Thumbnail / Open Graph / Poster Design 26"><img loading="lazy" src="assets/gallery/work-26.jpg" alt="Thumbnail, Open Graph and promotional poster design 26"><span>Creative Work 26</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-27.jpg" data-caption="Thumbnail / Open Graph / Poster Design 27"><img loading="lazy" src="assets/gallery/work-27.jpg" alt="Thumbnail, Open Graph and promotional poster design 27"><span>Creative Work 27</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-28.jpg" data-caption="Thumbnail / Open Graph / Poster Design 28"><img loading="lazy" src="assets/gallery/work-28.jpg" alt="Thumbnail, Open Graph and promotional poster design 28"><span>Creative Work 28</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-29.jpg" data-caption="Thumbnail / Open Graph / Poster Design 29"><img loading="lazy" src="assets/gallery/work-29.jpg" alt="Thumbnail, Open Graph and promotional poster design 29"><span>Creative Work 29</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-30.jpg" data-caption="Thumbnail / Open Graph / Poster Design 30"><img loading="lazy" src="assets/gallery/work-30.jpg" alt="Thumbnail, Open Graph and promotional poster design 30"><span>Creative Work 30</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-31.jpg" data-caption="Thumbnail / Open Graph / Poster Design 31"><img loading="lazy" src="assets/gallery/work-31.jpg" alt="Thumbnail, Open Graph and promotional poster design 31"><span>Creative Work 31</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-32.jpg" data-caption="Thumbnail / Open Graph / Poster Design 32"><img loading="lazy" src="assets/gallery/work-32.jpg" alt="Thumbnail, Open Graph and promotional poster design 32"><span>Creative Work 32</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-33.jpg" data-caption="Thumbnail / Open Graph / Poster Design 33"><img loading="lazy" src="assets/gallery/work-33.jpg" alt="Thumbnail, Open Graph and promotional poster design 33"><span>Creative Work 33</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-34.jpg" data-caption="Thumbnail / Open Graph / Poster Design 34"><img loading="lazy" src="assets/gallery/work-34.jpg" alt="Thumbnail, Open Graph and promotional poster design 34"><span>Creative Work 34</span></a>
+<a class="marquee-item lightbox-trigger" href="assets/gallery/work-35.jpg" data-caption="Thumbnail / Open Graph / Poster Design 35"><img loading="lazy" src="assets/gallery/work-35.jpg" alt="Thumbnail, Open Graph and promotional poster design 35"><span>Creative Work 35</span></a>  </div>
+      </div>
+
+      <p class="more-work-note">
+        Independent graphic design across a wider body of work, including thumbnails, posters, Open Graph images, promotional graphics and visual identities.
+      </p>
+    </section>
+
+    <!-- CRESCENTON / VENTURES -->
+    <section class="section ventures" id="ventures">
+      <div class="section-kicker">03 / LEADERSHIP &amp; PRODUCT BUILDING</div>
+
+      <div class="venture-heading">
+        <div>
+          <h2>Building with<br><em>CRESCENTON.</em></h2>
+          <p class="venture-intro">
+            I serve as the Chief Technology Officer (CTO) of CRESCENTON, contributing to technology, product development and creative direction across digital products, education, AI experimentation and creative services.
+          </p>
+        </div>
+        <a class="btn primary crescenton-link" href="https://crescenton.netlify.app/" target="_blank" rel="noopener noreferrer">Visit CRESCENTON <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="cto-banner">
+        <div class="cto-mark"><img src="assets/logos/logo1.png" alt="CRESCENTON logo"></div>
+        <div>
+          <span class="project-type">LEADERSHIP ROLE</span>
+          <h3>Chief Technology Officer <span>· CRESCENTON</span></h3>
+          <p>Working across product ideas, technical implementation, web experiences, creative tools and emerging technology. Several projects remain in active development.</p>
+        </div>
+      </div>
+
+      <div class="project-grid cto-project-grid">
+        <a class="project-card project-card-link" href="https://github.com/crescenton/pyislamic_prayer" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-book-quran" aria-hidden="true"></i></div>
+          <div class="project-type">PYTHON LIBRARY · OPEN SOURCE</div>
+          <h3>PyIslamic Prayer</h3>
+          <p>A Python library for Islamic prayer-time calculations and related utilities.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://usool-u-tajweed.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div>
+          <div class="project-type">EDTECH · TAJWEED</div>
+          <h3>Usool-e-Tajweed</h3>
+          <p>A learning-focused digital platform for Usool-e-Tajweed.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://cresfocus.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+          <div class="project-type">PRODUCTIVITY · FOCUS</div>
+          <h3>CRES Focus</h3>
+          <p>A focused productivity experience within the CRESCENTON ecosystem.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://iqradgi.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+          <div class="project-type">INSTITUTE · DIGITAL PRESENCE</div>
+          <h3>Iqra DGI</h3>
+          <p>Website and digital experience for Iqra Digital Institute.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://snayeem.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></div>
+          <div class="project-type">WEB PLATFORM</div>
+          <h3>SNayeem</h3>
+          <p>A web project developed as part of the wider CRESCENTON work.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://crescademy.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+          <div class="project-type">EDTECH · LEARNING</div>
+          <h3>CrescaDemy</h3>
+          <p>An educational platform initiative for programming, technology and AI learning.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://crescenton.netlify.app/tools/qr.html" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-qrcode" aria-hidden="true"></i></div>
+          <div class="project-type">WEB TOOL</div>
+          <h3>CresQR</h3>
+          <p>A QR creation tool with custom sharing and branded features.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+
+        <a class="project-card project-card-link" href="https://cresnano-ai.onrender.com/" target="_blank" rel="noopener noreferrer">
+          <div class="project-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+          <div class="project-type">AI · EXPERIMENTAL</div>
+          <h3>CRES Nano AI</h3>
+          <p>An AI-focused project exploring accessible intelligent experiences.</p>
+          <span class="project-link">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </a>
+      </div>
+
+      <div class="note-box">
+        <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+        <span>As CTO of CRESCENTON, I contribute to product development, technical implementation and digital experiences. More projects are in progress and will be shared as they are ready for release.</span>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section-kicker">04 / EXPERTISE</div>
+      <h2>Skills &amp;<br><em>technology.</em></h2>
+      <p class="skills-intro">Technologies, tools and creative disciplines I work with across development, AI and digital media.</p>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <span class="skill-label">01 / DEVELOPMENT</span>
+          <div class="chips">
+            <span>Python</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SQL</span><span>Firebase</span><span>Git &amp; GitHub</span><span>Responsive Design</span><span>UI/UX</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">02 / PYTHON &amp; DATA</span>
+          <div class="chips">
+            <span>NumPy</span><span>Pandas</span><span>RDKit</span><span>Plotly</span><span>Data Analysis</span><span>Data Visualisation</span><span>Package Development</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">03 / ARTIFICIAL INTELLIGENCE</span>
+          <div class="chips">
+            <span>ChatGPT</span><span>Google Gemini</span><span>Google AI Studio</span><span>Google Veo</span><span>Midjourney</span><span>Prompt Engineering</span><span>AI Research</span><span>AI Image Generation</span><span>AI Video Generation</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">04 / AI-POWERED DEVELOPMENT</span>
+          <div class="chips">
+            <span>Vibe Coding</span><span>Prompt-driven Development</span><span>Rapid Prototyping</span><span>AI Debugging</span><span>API Integrations</span><span>Workflow Automation</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">05 / GRAPHIC DESIGN</span>
+          <div class="chips">
+            <span>Canva</span><span>Photopea</span><span>PixelLab</span><span>Imagitor</span><span>Picsart</span><span>CresPixel</span><span>Brand Identity</span><span>Visual Design</span><span>Thumbnail Design</span><span>Poster Design</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">06 / MOTION &amp; VIDEO</span>
+          <div class="chips">
+            <span>CapCut</span><span>KineMaster</span><span>InShot</span><span>VN Editor</span><span>FlipaClip</span><span>Ibis Paint X</span><span>2D Animation</span><span>Motion Graphics</span><span>Keyframe Animation</span><span>Video Editing</span><span>Animated Advertising</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">07 / SEO &amp; DIGITAL GROWTH</span>
+          <div class="chips">
+            <span>Google SEO</span><span>Bing SEO</span><span>Keyword Research</span><span>On-page SEO</span><span>Technical SEO</span><span>Meta Optimisation</span><span>Open Graph</span><span>Search Indexing</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="skills-foot">Continuously learning, experimenting and building through practical projects.</p>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section experience" id="experience">
+      <div class="section-kicker">05 / PROFESSIONAL JOURNEY</div>
+      <h2>A journey of<br><em>continuous growth.</em></h2>
+
+      <div class="journey">
+        <div>
+          <time>2021 — CREATIVE FOUNDATIONS</time>
+          <p>Began graphic design, video editing and digital content creation.</p>
+        </div>
+        <div>
+          <time>2022 — EXPLORATION</time>
+          <p>Explored HTML, CSS, UI design, AI tools and independent creative work.</p>
+        </div>
+        <div>
+          <time>2023 — CRESCENTON</time>
+          <p>Established the foundation of CRESCENTON and expanded into web development, animation and motion graphics.</p>
+        </div>
+        <div>
+          <time>2024 — PROGRAMMING</time>
+          <p>Started Python and JavaScript, exploring software development and AI-assisted workflows.</p>
+        </div>
+        <div>
+          <time>2025 — PRODUCT DEVELOPMENT</time>
+          <p>Explored Python libraries, databases, integrations and collaborative technology projects.</p>
+        </div>
+        <div>
+          <time>2026 — BUILDING &amp; LEADERSHIP</time>
+          <p>Developing digital products, creative tools and AI-powered experiences as CTO of CRESCENTON.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section achievements" id="achievements">
+      <div class="section-kicker">06 / ACHIEVEMENTS &amp; RECOGNITION</div>
+      <div class="section-heading">
+        <h2>Milestones<br><em>worth sharing.</em></h2>
+        <p>Selected certificates and participation highlights. Select an image to view it in full size.</p>
+      </div>
+
+      <div class="achievement-grid">
+        <figure class="achievement-card">
+          <a class="lightbox-trigger" href="achievement/Hack2skill-Certificate.png" data-caption="Google + Hack2Skill Certificate">
+            <img loading="lazy" src="achievement/Hack2skill-Certificate.png" alt="Google and Hack2Skill certificate">
+          </a>
+          <figcaption><b>Google + Hack2Skill</b><span>Certificate / recognition</span></figcaption>
+        </figure>
+
+        <figure class="achievement-card">
+          <a class="lightbox-trigger" href="achievement/PosterNBL_2025.jpg" data-caption="International Conference Poster Presentation">
+            <img loading="lazy" src="achievement/PosterNBL_2025.jpg" alt="International conference poster presentation">
+          </a>
+          <figcaption><b>Poster Presentation</b><span>International Conference</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="section-kicker">07 / GET IN TOUCH</div>
+      <h2>Have an idea?<br><em>Let's make it real.</em></h2>
+      <p>For design projects, websites, collaborations or creative opportunities, feel free to reach out.</p>
+
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:syedsajidulhaq@gmail.com">Email me <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <a class="btn secondary" href="https://wa.me/919103301945" target="_blank" rel="noopener noreferrer">WhatsApp <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="socials" aria-label="Social and professional profiles">
+        <a href="https://github.com/SyedSajidulhaq" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/syedsajidulhaq/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://youtube.com/@syedsajidulhaq" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://linkedin.com/in/SyedSajidulhaq" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://syedsajidulhaq.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Portfolio"><i class="fa-solid fa-globe"></i></a>
+        <a href="https://crescenton.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Company Website"><i class="fa-solid fa-building"></i></a>
+        <a href="https://ytjobs.co/talent/timeline/439437" target="_blank" rel="noopener noreferrer" aria-label="YTJobs Profile"><i class="fa-solid fa-briefcase"></i></a>
+      </div>
+
+      <div class="contact-email">syedsajidulhaq@gmail.com <span>·</span> +91 91033 01945</div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home">
+      <span class="brand-mark">S</span>
+      <span>SYED SAJID <b>UL HAQ</b></span>
+    </a>
+    <span>Designed &amp; developed with curiosity. © <b id="year"></b></span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <!-- IMAGE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="lightboxClose" type="button" aria-label="Close image preview"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImg" alt="Expanded portfolio work">
+    <p id="lightboxCaption"></p>
   </div>
-</section>
-  
-<!-- Projects / Cards -->
-<section id="projects">
-  <h2 class="gradient-text">What I Do</h2>
-  <div class="cards">
-    <div class="card"><i class="fas fa-laptop-code"></i> Website Development</div>
-    <div class="card"><i class="fas fa-pencil-alt"></i> Logo & Branding</div>
-    <div class="card"><i class="fas fa-file-alt"></i> Landing Page Design</div>
-    <div class="card"><i class="fas fa-robot"></i> AI Automation Setup</div>
-    <div class="card"><i class="fas fa-lightbulb"></i> Prompt Engineering</div>
-    <div class="card"><i class="fas fa-image"></i> Thumbnail Creation</div> 
-  </div>
-</section>
 
-<!-- Timeline -->
-<section id="timeline">
-  <h2 class="gradient-text">Timeline</h2>
-  <div class="timeline">
-    <div class="event"><span>2022</span> Started coding</div>
-    <div class="event"><span>2023</span> Built first website</div>
-    <div class="event"><span>2023</span> Started Crescenton</div>
-    <div class="event"><span>2023</span> Workshops & Certifications</div>
-    <div class="event"><span>2025</span> CresNANO-AI</div>
-  </div>
-</section>
-
-<section id="achievements">
-  <h2 class="gradient-text">Achievements</h2>
-
-  <div class="achievement-block">
-    <div class="achievement-title">Poster Presentation at International Conference</div>
-    <img src="achievement/PosterNBL_2025.jpg" class="achievement-image" alt="Poster Presentation Certificate">
-     </div>
-  <center> <a href="https://cresnano-ai.onrender.com/" target="_blank" class="resume-btn">Try CresNANO-AI</a>
-</center>
-  <br><br>
-  
-   <div class="achievement-block">
-    <div class="achievement-title">Google + Hack2Skill Recognition</div>
-    <img src="achievement/Hack2skill-Certificate.png" class="achievement-image" alt="Google Hack2Skill Certificate">
-  </div>
-
-  <div class="achievement-block">
-    <div class="achievement-title">Vibe Coding In Windsurf</div>
-    <img src="https://cdn.filestackcontent.com/ywzO6nZWTrmRbjniApMj?policy=eyJjYWxsIjpbInJlYWQiXSwiZXhwaXJ5IjoxNzY0OTU5NzY3LCJwYXRoIjoiLyJ9&signature=e2144f94747053e4413e32054d01c165e89222f69d6c991c6e057fcd48763d3f" class="achievement-image" alt="Vibe Coding In Windsurf">
-  </div>
-
-  <div class="achievement-block">
-    <div class="achievement-title">Data Analytics</div>
-    <img src="https://cdn.filestackcontent.com/IpgocIBqRjqIpLgvWPeH?policy=eyJjYWxsIjpbInJlYWQiXSwiZXhwaXJ5IjoxNzY0OTU5NzM3LCJwYXRoIjoiLyJ9&signature=21dfbe10c628d2b0b21312625bc13028ea7c0ad6a69b9ba2c89e9a35197b3e62" class="achievement-image" alt="Data Analytics">
-  </div>
-
-</section>
-
-<!-- Footer -->
-<footer id="contact">
- 
-  <div class="social-row">
-    <a href="https://github.com/SyedSajidulhaq" target="_blank"><i class="fab fa-github"></i></a>
-    <a href="https://www.instagram.com/syedsajidulhaq/" target="_blank"><i class="fab fa-instagram"></i></a>
-    <a href="https://ytjobs.co/talent/timeline/439437" target="_blank"><i class="fas fa-briefcase"></i></a>
-    <a href="https://youtube.com/@syedsajidulhaq" target="_blank"><i class="fab fa-youtube"></i></a>
-    <a href="https://linkedin.com/in/SyedSajidulhaq" target="_blank"><i class="fab fa-linkedin"></i></a>
-    <a href="https://wa.me/919103301945" target="_blank"><i class="fab fa-whatsapp"></i></a>
-  </div>
-  <p>&copy; <span id="year"></span> Syed Sajid Ul Haq. All rights reserved.</p>
-
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
