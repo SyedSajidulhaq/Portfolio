@@ -1,60 +1,46 @@
-// Typing Animation
-const heroText = "SYED SAJID UL HAQ";
-let i = 0;
-function typeWriter() {
-  if (i < heroText.length) {
-    document.getElementById("hero-name").innerHTML += heroText.charAt(i);
-    i++;
-    setTimeout(typeWriter,120);
-  }
-}
-window.onload = () => {
-  typeWriter();
-  animateProgressBars();
+const nav=document.getElementById('nav');
+const menuBtn=document.getElementById('menuBtn');
+if(menuBtn&&nav){menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));}
+const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
+
+// Duplicate each marquee's content for a seamless continuous left-to-right loop.
+document.querySelectorAll('.marquee-track').forEach(track=>{
+  const original=track.innerHTML;
+  track.insertAdjacentHTML('beforeend',original);
+  track.querySelectorAll('a').forEach((a,i)=>{if(i>=track.children.length/2)a.setAttribute('aria-hidden','true');});
+});
+
+// Delegated lightbox handling also covers duplicated marquee items.
+const lightbox=document.getElementById('lightbox');
+const lightboxImg=document.getElementById('lightboxImg');
+const lightboxCaption=document.getElementById('lightboxCaption');
+const closeLightbox=()=>{
+  if(!lightbox)return;
+  lightbox.classList.remove('show');
+  lightbox.setAttribute('aria-hidden','true');
+  if(lightboxImg)lightboxImg.src='';
 };
-
-// Sidebar Toggle
-const sidebar = document.getElementById('sidebar');
-const toggleBtn = document.getElementById('sidebarToggle');
-toggleBtn.addEventListener('click',()=>{
-  sidebar.style.transform = sidebar.style.transform==='translateX(0px)'?'translateX(-100%)':'translateX(0)';
+document.addEventListener('click',event=>{
+  const link=event.target.closest('.lightbox-trigger');
+  if(link){
+    event.preventDefault();
+    if(!lightbox)return;
+    lightboxImg.src=link.getAttribute('href');
+    lightboxCaption.textContent=link.dataset.caption||link.querySelector('img')?.alt||'Portfolio image';
+    lightbox.classList.add('show');
+    lightbox.setAttribute('aria-hidden','false');
+  }
 });
+document.getElementById('lightboxClose')?.addEventListener('click',closeLightbox);
+lightbox?.addEventListener('click',event=>{if(event.target===lightbox)closeLightbox();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeLightbox();});
 
-// Dark Mode Toggle
-const darkToggle = document.getElementById('darkModeToggle');
-darkToggle.addEventListener('click',()=>{
-  document.body.classList.toggle('dark-mode');
-  darkToggle.innerHTML = document.body.classList.contains('dark-mode')? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
-});
-
-// Scroll reveal
-const observer = new IntersectionObserver((entries, obs)=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add('reveal');
-      obs.unobserve(entry.target);
-    }
-  });
-},{threshold:0.1});
-
-document.querySelectorAll('section, .card, .achievement, .event').forEach(el=>{
-  el.classList.add('before-reveal');
-  observer.observe(el);
-});
-
-// Animate Progress Bars
-function animateProgressBars(){
-  const bars = document.querySelectorAll('.progress');
-  bars.forEach(bar=>{
-    const width = bar.style.width;
-    bar.style.width = '0';
-    setTimeout(()=>{ bar.style.width = width; }, 500);
-  });
-  const resumeBtn = document.querySelector(".resume-btn");
-
-resumeBtn.addEventListener("click", () => {
-  alert("Resume download started. Thank you for visiting my portfolio.");
-});
+// Reveal content gently as it enters the viewport.
+if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target);}
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.section-heading,.about-card,.fact-card,.project-card,.skill-group,.journey>div,.achievement-card').forEach(el=>observer.observe(el));
 }
-
-  
